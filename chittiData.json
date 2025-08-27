@@ -1,0 +1,116 @@
+{
+  "chittis": [
+    {
+      "name": "Younus",
+      "status": "Active",
+      "totalAmount": 30000,
+      "monthlyPayment": 2500,
+      "period": 12,
+      "progress": 1
+    },
+    {
+      "name": "Bader",
+      "status": "Active",
+      "totalAmount": 30000,
+      "monthlyPayment": 2500,
+      "period": 12,
+      "progress": 1
+    },
+    {
+      "name": "Khatija",
+      "status": "Active",
+      "totalAmount": 60000,
+      "monthlyPayment": 5000,
+      "period": 12,
+      "progress": 1
+    },
+    {
+      "name": "Habeeba",
+      "status": "Active",
+      "totalAmount": 60000,
+      "monthlyPayment": 5000,
+      "period": 12,
+      "progress": 1
+    },
+    {
+      "name": "ahmed",
+      "status": "Active",
+      "totalAmount": 30000,
+      "monthlyPayment": 2500,
+      "period": 12,
+      "progress": 1
+    },
+    {
+      "name": "Abdul Basith",
+      "status": "Active",
+      "totalAmount": 60000,
+      "monthlyPayment": 5000,
+      "period": 12,
+      "progress": 1
+    },
+    {
+      "name": "Parkline Agency",
+      "status": "Active",
+      "totalAmount": 60000,
+      "monthlyPayment": 5000,
+      "period": 12,
+      "progress": 1
+    },
+    {
+      "name": "Ammul",
+      "status": "Active",
+      "totalAmount": 60000,
+      "monthlyPayment": 5000,
+      "period": 12,
+      "progress": 1
+    },
+    {
+      "name": "Hajera Kauser",
+      "status": "Active",
+      "totalAmount": 60000,
+      "monthlyPayment": 5000,
+      "period": 12,
+      "progress": 1
+    },
+    {
+      "name": "Hafsa Maheen",
+      "status": "Active",
+      "totalAmount": 60000,
+      "monthlyPayment": 5000,
+      "period": 12,
+      "progress": 1
+    },
+    {
+      "name": "Abdul Hannan",
+      "status": "Active",
+      "totalAmount": 60000,
+      "monthlyPayment": 5000,
+      "period": 12,
+      "progress": 1
+    },
+    {
+      "name": "Ibtehaj",
+      "status": "Active",
+      "totalAmount": 60000,
+      "monthlyPayment": 60000,
+      "period": 12,
+      "progress": 1
+    },
+    {
+      "name": "mariya",
+      "status": "Active",
+      "totalAmount": 60000,
+      "monthlyPayment": 5000,
+      "period": 12,
+      "progress": 1
+    },
+    {
+      "name": "Faiyaz",
+      "status": "Active",
+      "totalAmount": 30000,
+      "monthlyPayment": 2500,
+      "period": 12,
+      "progress": 1
+    }
+  ]
+}
